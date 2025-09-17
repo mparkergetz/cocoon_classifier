@@ -1,0 +1,7 @@
+data/*
+output/*
+yolo_train/runs/
+yolo_train/wandb
+*.pth
+*.csv
+*.pt
